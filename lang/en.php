@@ -1,0 +1,36 @@
+<?php
+return [
+    'login_title' => 'Login',
+    'login_email' => 'Email',
+    'login_password' => 'Password',
+    'login_button' => 'Sign In',
+    'login_error' => 'Invalid credentials',
+    
+    'dashboard_title' => 'Dashboard',
+    'dashboard_welcome' => 'Welcome',
+    
+    'menu_dashboard' => 'Home',
+    'menu_candidates' => 'Job Applications',
+    'menu_training' => 'Training',
+    'menu_self_applications' => 'Self Applications',
+    'menu_agenda' => 'Calendar',
+    'menu_documents' => 'Documents',
+    'menu_cv' => 'Resume',
+    'menu_communication' => 'Communication',
+    'menu_reports' => 'Reports',
+    'menu_admin' => 'Administration',
+    'menu_logout' => 'Logout',
+    
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'edit' => 'Edit',
+    'delete' => 'Delete',
+    'search' => 'Search',
+    'filter' => 'Filter',
+    'export' => 'Export',
+    'import' => 'Import',
+    'actions' => 'Actions',
+    'status' => 'Status',
+    'date' => 'Date',
+    'notes' => 'Notes',
+];

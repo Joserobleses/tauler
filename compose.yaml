@@ -1,0 +1,107 @@
+name: tauler2
+
+services:
+  app:
+    build:
+      context: .
+      args:
+        PHP_VERSION: ${TAULER_PHP_VERSION:-8.5}
+    image: tauler2-app:latest
+    ports:
+      - "${TAULER_PORT:-8090}:80"
+    environment:
+      # Variables reales que lee config/app.php (tienen prioridad sobre .env)
+      DB_HOST: ${TAULER_DB_HOST:-db}
+      DB_PORT: ${TAULER_DB_PORT:-3306}
+      DB_DATABASE: ${TAULER_DB_NAME:-taulerempleu}
+      DB_USERNAME: ${TAULER_DB_USER:-tauler}
+      DB_PASSWORD: ${TAULER_DB_PASSWORD:-tauler_dev_pass}
+      APP_KEY: ${TAULER_APP_KEY:-base64:sHfhrNx3MvQX9gxI3yoWYslubxjPH0pk44vgaXId5tM=}
+      AI_PROVIDER: ${TAULER_AI_PROVIDER:-local}
+      AI_API_KEY: ${TAULER_AI_API_KEY:-}
+      AI_MODEL: ${TAULER_AI_MODEL:-gpt-4o-mini}
+      # Caducidad de sesión (segundos): inactividad y duración máxima absoluta
+      SESSION_IDLE_TIMEOUT: ${TAULER_SESSION_IDLE_TIMEOUT:-1800}
+      SESSION_ABSOLUTE_TIMEOUT: ${TAULER_SESSION_ABSOLUTE_TIMEOUT:-28800}
+      # Datos legales del titular (opcionales; si faltan se muestran como pendientes)
+      LEGAL_HOLDER_NAME: ${TAULER_LEGAL_HOLDER_NAME:-}
+      LEGAL_HOLDER_NIF: ${TAULER_LEGAL_HOLDER_NIF:-}
+      LEGAL_HOLDER_ADDRESS: ${TAULER_LEGAL_HOLDER_ADDRESS:-}
+      LEGAL_HOLDER_EMAIL: ${TAULER_LEGAL_HOLDER_EMAIL:-}
+      LEGAL_DPO_EMAIL: ${TAULER_LEGAL_DPO_EMAIL:-}
+    volumes:
+      # Código en vivo: los cambios se ven sin reconstruir la imagen
+      - .:/var/www/html
+      # Datos privados (adjuntos, copias JSON) en un volumen propio
+      - tauler_storage:/var/www/html/storage
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: ${TAULER_DB_NAME:-taulerempleu}
+      MARIADB_USER: ${TAULER_DB_USER:-tauler}
+      MARIADB_PASSWORD: ${TAULER_DB_PASSWORD:-tauler_dev_pass}
+      MARIADB_ROOT_PASSWORD: ${TAULER_DB_ROOT_PASSWORD:-tauler_root_pass}
+    ports:
+      - "${TAULER_DB_PORT_HOST:-3309}:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      # Importación automática la primera vez que el volumen está vacío
+      - ./docker/db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # Conexión TCP como usuario de la app: solo funciona cuando la
+      # importación inicial ha terminado y el servidor definitivo escucha.
+      test: ["CMD-SHELL", "mariadb --protocol=TCP -h 127.0.0.1 -u$$MARIADB_USER -p$$MARIADB_PASSWORD -e 'SELECT 1' $$MARIADB_DATABASE >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 20s
+    restart: unless-stopped
+
+  # MySQL 8.4 alternativo. Para usarlo:
+  #   .env.docker con TAULER_DB_HOST=mysql
+  #   docker compose --env-file .env.docker --profile mysql up -d
+  mysql:
+    profiles: ["mysql"]
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${TAULER_DB_NAME:-taulerempleu}
+      MYSQL_USER: ${TAULER_DB_USER:-tauler}
+      MYSQL_PASSWORD: ${TAULER_DB_PASSWORD:-tauler_dev_pass}
+      MYSQL_ROOT_PASSWORD: ${TAULER_DB_ROOT_PASSWORD:-tauler_root_pass}
+    ports:
+      - "${TAULER_MYSQL_PORT_HOST:-3310}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./docker/db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 20s
+    restart: unless-stopped
+
+  # phpMyAdmin opcional (perfil "tools"):
+  #   docker compose --profile tools up -d
+  phpmyadmin:
+    profiles: ["tools"]
+    image: phpmyadmin:latest
+    ports:
+      - "${TAULER_PMA_PORT:-8091}:80"
+    environment:
+      PMA_HOST: ${TAULER_DB_HOST:-db}
+      UPLOAD_LIMIT: 128M
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  mariadb_data:
+  mysql_data:
+  tauler_storage:

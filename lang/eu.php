@@ -1,0 +1,36 @@
+<?php
+return [
+    'login_title' => 'Saioa Hasi',
+    'login_email' => 'Helbide elektronikoa',
+    'login_password' => 'Pasahitza',
+    'login_button' => 'Sartu',
+    'login_error' => 'Kredentzial okerrak',
+    
+    'dashboard_title' => 'Kontrol Panela',
+    'dashboard_welcome' => 'Ongi etorri',
+    
+    'menu_dashboard' => 'Hasiera',
+    'menu_candidates' => 'Kandidaturak',
+    'menu_training' => 'Formakuntza',
+    'menu_self_applications' => 'Autokandidaturak',
+    'menu_agenda' => 'Agenda',
+    'menu_documents' => 'Dokumentuak',
+    'menu_cv' => 'Curriculuma',
+    'menu_communication' => 'Komunikazioa',
+    'menu_reports' => 'Txostenak',
+    'menu_admin' => 'Administrazioa',
+    'menu_logout' => 'Saioa itxi',
+    
+    'save' => 'Gorde',
+    'cancel' => 'Utzi',
+    'edit' => 'Editatu',
+    'delete' => 'Ezabatu',
+    'search' => 'Bilatu',
+    'filter' => 'Iragazi',
+    'export' => 'Esportatu',
+    'import' => 'Inportatu',
+    'actions' => 'Ekintzak',
+    'status' => 'Egoera',
+    'date' => 'Data',
+    'notes' => 'Oharrak',
+];

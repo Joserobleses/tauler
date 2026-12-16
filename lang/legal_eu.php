@@ -1,0 +1,87 @@
+<?php
+/**
+ * Euskarazko itzulpena lege-orri publikoetarako.
+ * lang/legal_es.php oinarrizko hiztegiko gakoak gainidazten ditu.
+ */
+return [
+    // Interfaze komuna
+    'skip' => 'Saltatu eduki legalera',
+    'back_login' => 'Itzuli sarbidera',
+    'back_app' => 'Itzuli panelera',
+    'last_updated' => 'Azken eguneratzea: 2026ko abendua',
+    'pending_value' => '[konfiguratzeko zain]',
+    'pending_notice' => 'Zain gisa markatuta agertzen den titularraren identifikazio-informazioa ez da oraindik konfiguratu. Erakundearen ezarpenetan osatuko da.',
+    'legal_docs_aria' => 'Dokumentu legalak',
+    'lang_switch_aria' => 'Hizkuntza aldatu',
+    'footer_rights' => 'Eskubide guztiak erreserbatuta.',
+
+    // Lege oharra
+    'legal_aviso_title' => 'Lege oharra',
+    'legal_aviso_meta' => 'Tauler plataformaren titularraren lege-informazioa eta identifikazioa (LSSI-CE).',
+    'legal_aviso_intro' => 'Lege-ohar honek {{app_name}} plataformara (aurrerantzean, «Plataforma») sartzea eta erabiltzea arautzen ditu, {{website_url}} helbidean eskuragarri, 34/2002 Legearen (Informazioaren Gizarteko Zerbitzuei eta Merkataritza Elektronikoari buruzko Legea, LSSI-CE) 10. artikuluaren arabera.',
+    'legal_aviso_s1_title' => '1. Plataformaren titularra',
+    'legal_aviso_s1_body' => '<p><strong>Titularra:</strong> {{holder_name}}<br><strong>IFZ/CIF:</strong> {{holder_nif}}<br><strong>Helbidea:</strong> {{holder_address}}<br><strong>Helbide elektronikoa:</strong> {{holder_email}}</p><p>Titularra sektore publikoko erakundea bada, Kataluniako 19/2014 Legea ere aplikatzen zaio, abenduaren 29koa, gardentasunari, informazio publikorako sarbideari eta gobernu onari buruzkoa.</p>',
+    'legal_aviso_s2_title' => '2. Xedea eta erabilera-baldintzak',
+    'legal_aviso_s2_body' => '<p>Plataforma lan-orientazio taldeentzako laguntza-tresna da, hautagaitzak, prestakuntzak, autohautagaitzak, agenda, komunikazioak eta jarraipena kudeatzeko. Sarbidea erakunde arduradunak emandako izendun kredentzialen bidez egiten da.</p><p>Erabiltzaileak konpromisoa hartzen du Plataforma modu zilegi, arduratsu eta errespetuz erabiltzeko, hirugarrenen nortasuna ez usurpatzeko, datuak modu masiboan edo baimenik gabe ez ateratzeko eta eduki zilegi edo maltzurrak ez sartzeko.</p>',
+    'legal_aviso_s3_title' => '3. Jabetza intelektuala eta industriala',
+    'legal_aviso_s3_body' => '<p>Plataformaren kodea, diseinua, {{app_name}} marka, testuak eta elementu grafikoak titularrarenak dira edo lizentziarekin erabiltzen dira. Debekatuta dago haien erreprodukzioa, banaketa edo eraldaketa baimen espresurik gabe, legeak baimendutako erabilerak izan ezik.</p><p>Erabiltzaileek sartutako datu pertsonalak eta edukiak (curriculumak, oharrak, mezuak, dokumentuak) haien titularrenak dira eta ez dira hirugarrenei lagatzen, zerbitzua emateko beharrezkoak diren lagapenak edo legeak eskatutakoak izan ezik.</p>',
+    'legal_aviso_s4_title' => '4. Erantzukizuna eta hirugarrenen zerbitzuak',
+    'legal_aviso_s4_body' => '<p>Titularrak segurtasun, erabilgarritasun eta eguneratze neurri arrazoizkoak hartzen ditu, baina ezin du bermatu etenik eta akatsik ez izatea. Legeak baimendutako neurrian, ez du erantzuten Plataformaren erabilera desegokiak edo kanpoko zerbitzuak erabilgarri ez egoteak eragindako kalteen erantzukizunik.</p><p>Zenbait funtzioek hirugarrenen zerbitzuak kargatzen dituzte erabiltzaileak horietara sartzen denean soilik: bideo-deiak (Jitsi Meet), arbelezko arbelegia (WBO), mapak (OpenStreetMap/Nominatim), txertatutako bideoak (YouTube) eta enplegu-portaletako estekak. Zerbitzu horiek beren politika eta baldintzen arabera arautzen dira.</p>',
+    'legal_aviso_s5_title' => '5. Datuen babesa eta adimen artifiziala',
+    'legal_aviso_s5_body' => '<p>Datu pertsonalen tratamendua Pribatutasun Politikan eta Cookie Politikan arautzen da. Adimen artifizialeko funtzioak (Copilot) zirriborroak eta iradokizunak prestatzeko erabiltzen dira, aldez aurretiko anonimizazioarekin eta nahitaezko giza berrikuspenarekin; ez dute pertsona fisikoengan ondorio juridikoak dituen erabaki automatizaturik hartzen, DBEOaren eta (EB) 2024/1689 Erregelamenduaren (EU AI Act) arabera.</p>',
+    'legal_aviso_s6_title' => '6. Aplikatu beharreko legeria eta jurisdikzioa',
+    'legal_aviso_s6_body' => '<p>Ohar nau Espainiako legeriaren mende dago. Edozein auzitarako, titularraren egoitzaren arabera eskudun diren epaitegi eta auzitegietara eta kontsumitzaileen babesaren arloko araudira joko da, aplikagarria denean.</p>',
+    'legal_aviso_s7_title' => '7. Aldaketak eta harremana',
+    'legal_aviso_s7_body' => '<p>Titularrak ohar hau egunera dezake arau- edo aldaketa tekniketara egokitzeko; azken eguneratzearen data orri honen goiburuan agertzen da. Edozein zalantzarako {{holder_email}} helbidera idatz dezakezu.</p>',
+
+    // Pribatutasun politika
+    'legal_privacidad_title' => 'Pribatutasun politika',
+    'legal_privacidad_meta' => 'Datu pertsonalen tratamenduari buruzko informazioa, DBEOaren, LOPDGDDaren eta EU AI Acten arabera.',
+    'legal_privacidad_intro' => 'Politika honek azaltzen du nola tratatzen diren datu pertsonalak {{app_name}} plataforman, (EB) 2016/679 Erregelamenduaren (DBEO), 3/2018 Lege Organikoaren (LOPDGDD) eta (EB) 2024/1689 Erregelamenduaren (EU AI Act) arabera.',
+    'legal_privacidad_s1_title' => '1. Tratamenduaren arduraduna',
+    'legal_privacidad_s1_body' => '<p><strong>Arduraduna:</strong> {{holder_name}}<br><strong>IFZ/CIF:</strong> {{holder_nif}}<br><strong>Helbidea:</strong> {{holder_address}}<br><strong>Pribatutasun helbide elektronikoa:</strong> {{holder_email}}<br><strong>Datu Babeserako Ordezkaria (DPO):</strong> {{dpo_email}}</p>',
+    'legal_privacidad_s2_title' => '2. Tratatutako datu pertsonalak',
+    'legal_privacidad_s2_body' => '<p>Identifikazio- eta harreman-datuak (izena, helbide elektronikoa, telefonoa), curriculuma eta esperientzia, bideo-curriculuma, hautagaitzak eta autohautagaitzak, prestakuntza, agendako hitzorduak, txat-mezuak, enplegu-portaletako kredentzialak (AES-256rekin zifratuak) eta segurtasun-datu teknikoak (IPa, data eta ordua, auditoria-erregistroak) tratatzen dira. Erabiltzaileek emandako hirugarrenen datuek datu horiek ematen dituenaren oinarri legitimatzailea izan behar dute.</p>',
+    'legal_privacidad_s3_title' => '3. Xedeak eta oinarri juridikoak',
+    'legal_privacidad_s3_body' => '<ul><li><strong>Zerbitzua ematea</strong> lan-orientazioaren kudeaketarako: oinarri kontraktuala (DBEOaren 6.1.b art.).</li><li><strong>Hautagaitzak, prestakuntza eta jarraipena kudeatzea</strong>: zerbitzuaren exekuzioa, interes legitimoa edo baimena dagokionean.</li><li><strong>Komunikazioak eta jakinarazpenak</strong>: baimena edo interes legitimoa erabiltzailearekiko harremanean.</li><li><strong>Segurtasuna, auditoria eta iruzurraren prebentzioa</strong>: interes legitimoa (DBEOaren 6.1.f art.).</li><li><strong>Lege-betebeharrak betetzea</strong>: DBEOaren 6.1.c art.</li><li><strong>AA funtzioak (Copilot)</strong>: baimen espezifikoa curriculum digitalean, aldez aurretiko anonimizazioa eta giza gainbegiratzea.</li></ul>',
+    'legal_privacidad_s4_title' => '4. Kontserbazio-epeak',
+    'legal_privacidad_s4_body' => '<p>Datuak erakundearekiko edo erabiltzailearekiko harremana irauten duen bitartean gordetzen dira eta, ondoren, legezko preskripzio- eta erantzukizun-epeetan zehar. Auditoria-erregistroek eta segurtasun-kopiek epe mugatuak dituzte. Epe horiek igarota, datuak ezabatu edo modu atzenduezinean anonimizatzen dira.</p>',
+    'legal_privacidad_s5_title' => '5. Hartzaileak eta hirugarrenen zerbitzuak',
+    'legal_privacidad_s5_body' => '<p>Ez dira datuak hirugarrenei lagatzen, lege-betebeharra edo baimena izan ezik. Ostalaritza-, mantentze- eta segurtasun-hornitzaileek tratamenduaren arduradun gisa sar dezakete, DBEOaren 28. artikuluaren araberako kontratuarekin. Zenbait funtziok hirugarrenen zerbitzuak kargatzen dituzte erabiltzaileak horietara sartzen denean soilik (Jitsi Meet, WBO, OpenStreetMap/Nominatim, YouTube); zerbitzu horiek beren politikak aplikatzen dituzte. Nazioarteko transferentziak badaude, egokitasun-erabakiz edo DBEOaren 44. eta hurrengo artikuluen bermeez babesten dira.</p>',
+    'legal_privacidad_s6_title' => '6. Zure eskubideak',
+    'legal_privacidad_s6_body' => '<p>Sarbide, zuzenketa, ezabaketa, tratamendua mugatzea, eramangarritasun, aurkaritza eta erabaki automatizatuen mende ez egoteko eskubideak balia ditzakezu, bai eta baimena erretiratu ere, {{holder_email}} edo {{dpo_email}} helbidera idatziz. Aplikazioak datuak JSON formatuan esportatzeko eta pribatutasun-ezarpenetatik ezabaketa eskatzeko aukera ematen du. Uste baduzu ez dela behar bezala erantzun, Espainiako Datuen Babeserako Agentzian (www.aepd.es) reklama dezakezu.</p>',
+    'legal_privacidad_s7_title' => '7. Segurtasuna eta erabaki automatizatuak',
+    'legal_privacidad_s7_body' => '<p>Neurri tekniko eta antolakuntzakoak aplikatzen dira, hala nola kredentzial sentikorren zifratzea, pasahitzen hash-a, rol bidezko sarbide-kontrola, iraungitzedun saioak, auditoria-erregistroak eta segurtasun-kopiak. Adimen artifiziala orientazioaren lagungarri gisa erabiltzen da: testua anonimizatu egiten da aztertu aurretik, iradokizunek giza berrikuspena behar dute eta ez dira ondorio juridiko edo esanguratsuak dituzten erabaki automatizaturik hartzen (DBEOaren 22. art.; EU AI Acten 14. art.).</p>',
+    'legal_privacidad_s8_title' => '8. Adingabeak',
+    'legal_privacidad_s8_body' => '<p>Zerbitzua jarduteko gaitasun nahikoa duten pertsonei zuzenduta dago. 14 urtetik beherako pertsonekin erabiltzen bada, haien legezko ordezkarien baimena edo baimendua beharko da. Edozein argibiderako {{holder_email}} helbidera jo dezakezu.</p>',
+
+    // Cookie politika
+    'legal_cookies_title' => 'Cookie politika',
+    'legal_cookies_meta' => 'Taulerrek erabiltzen dituen ezinbesteko cookie teknikoei buruzko informazioa.',
+    'legal_cookies_intro' => 'Politika honek {{app_name}} plataforman cookieen eta antzeko teknologien erabilerari buruzko informazioa ematen du, LSSI-CEren 22.2 artikuluaren eta datuen babesaren arloko araudiaren arabera.',
+    'legal_cookies_s1_title' => '1. Zer dira cookieak',
+    'legal_cookies_s1_body' => '<p>Cookieak nabigatzaileak informazioa gogoratzeko gordetzen dituen fitxategi txikiak dira. Plataformak eskatutako zerbitzua emateko ezinbestekoak diren cookie teknikoak soilik erabiltzen ditu, beraz ez du aldez aurreko baimen-bannerrik behar.</p>',
+    'legal_cookies_s2_title' => '2. Erabilitako cookieak',
+    'legal_cookies_s2_body' => '<p>Saio-cookie bakarra erabiltzen da, PHPk kudeatua (normalean <strong>PHPSESSID</strong> izenekoa), titular propioekoa, tekniko motakoa eta saio-iraupenekoa (nabigatzailea ixtean edo saioa iraungitzean ezabatzen da). Bere helburua saio autentifikatua mantentzea, gonbidatuaren hizkuntza-hobespena gogoratzea eta formularioak CSRFren aurka babestea da. Ez da publizitaterako, profilak egiteko edo analisirako erabiltzen.</p>',
+    'legal_cookies_s3_title' => '3. Hirugarrenen zerbitzuak',
+    'legal_cookies_s3_body' => '<p>Ez da cookie analitiko, publizitario edo sare sozialik instalatzen. Bideo-deia (Jitsi Meet), arbelegia (WBO) edo txertatutako bideo bat (YouTube) borondatez irekitzean, nabigatzaileak hirugarrenen iframeak kargatzen ditu, eta horiek beren cookieak ezar ditzakete; haien erabilera zerbitzu horien politiken araberakoa da. OpenStreetMap mapak eta Nominatim alderantzizko geokodifikazioa nabigatzaileak eskatzen ditu funtzio horiek erabiltzen direnean soilik.</p>',
+    'legal_cookies_s4_title' => '4. Cookieak nola kudeatu',
+    'legal_cookies_s4_body' => '<p>Nabigatzailea konfigura dezakezu cookieak blokeatzeko edo ezabatzeko. Kontuan izan saio-cookiea blokeatzeak saioa hastea eta Plataforma erabiltzea eragozten duela. Cookieei buruzko zalantzarako, idatzi {{holder_email}} helbidera.</p>',
+    'legal_cookies_s5_title' => '5. Eguneraketak',
+    'legal_cookies_s5_body' => '<p>Politika hau egunera daiteke erabilitako cookieak edo aplikatu beharreko araudia aldatzen badira. Azken berrikuspenaren data orri honen goiburuan adierazten da.</p>',
+
+    // Irisgarritasun adierazpena
+    'legal_accesibilidad_title' => 'Irisgarritasun adierazpena',
+    'legal_accesibilidad_meta' => 'Irisgarritasunarekiko konpromisoa eta WCAG 2.1 AA, UNE-EN 301549, 13/2014 Legea eta 56/2009 Dekretuarekiko adostasuna.',
+    'legal_accesibilidad_intro' => '{{holder_name}} konpromisoa hartzen du {{app_name}} plataforma pertsona guztientzat irisgarria izateko, WCAG 2.1 AA mailako jarraibideen eta UNE-EN 301549 arauaren arabera.',
+    'legal_accesibilidad_s1_title' => '1. Arau-esparrua',
+    'legal_accesibilidad_s1_body' => '<p>Katalunian 13/2014 Legea, urriaren 30ekoa, irisgarritasunari buruzkoa, eta 56/2009 Dekretua, apirilaren 7koa, teknologia digitalen irisgarritasuna sustatzeko, aplikatzen dira. Titularra sektore publikoko erakundea bada, 19/2014 Legea ere gehitzen da, gardentasunari eta informazio publikorako sarbideari buruzkoa.</p>',
+    'legal_accesibilidad_s2_title' => '2. Hartutako neurriak',
+    'legal_accesibilidad_s2_body' => '<ul><li>Egitura semantikoa, goiburu hierarkikoekin, eskualdeekin eta edukira salto egiteko estekekin.</li><li>Orrian eta hizkuntza-aldaketetan adierazitako hizkuntza.</li><li>Teklatuzko nabigazioa menuetan, goitibeheratan eta egutegian, foku-adierazle ikusgarriarekin.</li><li>Testu-kontrastea berrikusia AA maila betetzeko, eta erakundeak konfigura ditzakeen koloreak.</li><li>Ikur dekoratiboak pantaila-irakurleengandik ezkutatuta eta ARIA etiketa itzuliak.</li><li>Formularioak etiketekin, errore-mezuekin eta ARIA rolekin iragarritako egoerekin.</li><li><code>prefers-reduced-motion</code> hobespenaren errespetua eta inprimatzeko estilo espezifikoak.</li></ul>',
+    'legal_accesibilidad_s3_title' => '3. Ezagututako mugak',
+    'legal_accesibilidad_s3_body' => '<p>Irisgarritasuna etengabeko prozesua da. Ondare-txantiloiek ikur dekoratiboak edo itzuli gabeko testuak izan ditzakete, eta txertatutako hirugarrenen zerbitzu batzuk (Jitsi Meet, WBO, YouTube, mapak) ez daude gure kontrolpean, beraz ezin da haien adostasuna bermatu. Etengabe berrikusten eta zuzentzen ditugu oztopoak.</p>',
+    'legal_accesibilidad_s4_title' => '4. Oztopoen berri ematea eta harremana',
+    'legal_accesibilidad_s4_body' => '<p>Irisgarritasun-oztopo bat aurkitzen baduzu, idatzi {{holder_email}} helbidera (edo {{dpo_email}} helbidera datu pertsonalak ukitzen baditu), adieraziz orria, egin nahi zenuen ekintza, erabilitako gailua eta nabigatzailea. Epe arrazoizko batean erantzungo dugu eta sarbide-alternatiba bat eskaintzen saiatuko gara.</p>',
+    'legal_accesibilidad_s5_title' => '5. Ebaluazioa eta eguneratzea',
+    'legal_accesibilidad_s5_body' => '<p>Aldizkako berrikuspenak, proba automatikoak eta eskuliburuak egiten dira pantaila-irakurleekin eta teklatuzko nabigazioarekin. Helburua WCAG 2.1 AA maila mantentzea eta etorkizuneko berrikuspenetan WCAG 2.2 AA mailara hurbiltzea da.</p>',
+];

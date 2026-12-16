@@ -1,0 +1,36 @@
+<?php
+return [
+    'login_title' => 'Iniciar Sesión',
+    'login_email' => 'Correo electrónico',
+    'login_password' => 'Contrasinal',
+    'login_button' => 'Entrar',
+    'login_error' => 'Credenciais incorrectas',
+    
+    'dashboard_title' => 'Panel de Control',
+    'dashboard_welcome' => 'Benvido/a',
+    
+    'menu_dashboard' => 'Inicio',
+    'menu_candidates' => 'Candidaturas',
+    'menu_training' => 'Formación',
+    'menu_self_applications' => 'Autocandidaturas',
+    'menu_agenda' => 'Axenda',
+    'menu_documents' => 'Documentos',
+    'menu_cv' => 'Currículo',
+    'menu_communication' => 'Comunicación',
+    'menu_reports' => 'Informes',
+    'menu_admin' => 'Administración',
+    'menu_logout' => 'Pechar sesión',
+    
+    'save' => 'Gardar',
+    'cancel' => 'Cancelar',
+    'edit' => 'Editar',
+    'delete' => 'Eliminar',
+    'search' => 'Buscar',
+    'filter' => 'Filtrar',
+    'export' => 'Exportar',
+    'import' => 'Importar',
+    'actions' => 'Accións',
+    'status' => 'Estado',
+    'date' => 'Data',
+    'notes' => 'Notas',
+];

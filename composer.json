@@ -1,0 +1,13 @@
+{
+    "name": "tauler/seleccio-professional",
+    "description": "Plataforma de seguimiento de búsqueda de empleo",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}

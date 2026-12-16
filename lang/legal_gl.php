@@ -1,0 +1,87 @@
+<?php
+/**
+ * Tradución ao galego das páxinas legais públicas.
+ * Sobrescribe por clave o dicionario base lang/legal_es.php.
+ */
+return [
+    // Interface común
+    'skip' => 'Saltar ao contido legal',
+    'back_login' => 'Volver ao acceso',
+    'back_app' => 'Volver ao panel',
+    'last_updated' => 'Última actualización: decembro de 2026',
+    'pending_value' => '[pendente de configurar]',
+    'pending_notice' => 'A información identificativa do titular que aparece marcada como pendente aínda non se configurou. Completarase nos axustes da organización.',
+    'legal_docs_aria' => 'Documentos legais',
+    'lang_switch_aria' => 'Cambiar idioma',
+    'footer_rights' => 'Todos os dereitos reservados.',
+
+    // Aviso legal
+    'legal_aviso_title' => 'Aviso legal',
+    'legal_aviso_meta' => 'Información legal e identificación do titular da plataforma Tauler (LSSI-CE).',
+    'legal_aviso_intro' => 'Este aviso legal regula o acceso e uso da plataforma {{app_name}} (en diante, «a Plataforma»), accesible en {{website_url}}, conforme ao artigo 10 da Lei 34/2002 de Servizos da Sociedade da Información e de Comercio Electrónico (LSSI-CE).',
+    'legal_aviso_s1_title' => '1. Titular da plataforma',
+    'legal_aviso_s1_body' => '<p><strong>Titular:</strong> {{holder_name}}<br><strong>NIF/CIF:</strong> {{holder_nif}}<br><strong>Domicilio:</strong> {{holder_address}}<br><strong>Correo electrónico:</strong> {{holder_email}}</p><p>Se o titular é unha entidade do sector público, resulta ademais aplicable a Lei 19/2014, do 29 de decembro, de transparencia, acceso á información pública e bo goberno de Cataluña.</p>',
+    'legal_aviso_s2_title' => '2. Obxecto e condicións de uso',
+    'legal_aviso_s2_body' => '<p>A Plataforma é unha ferramenta de apoio a equipos de orientación laboral para xestionar candidaturas, formacións, autocandidaturas, axenda, comunicacións e acompañamento. O acceso realízase mediante credenciais nominativas facilitadas pola entidade responsable.</p><p>O usuario comprométese a usar a Plataforma de forma lícita, dilixente e respectuosa, a non suplantar a identidade de terceiros, a non extraer datos de forma masiva ou non autorizada e a non introducir contidos ilícitos ou maliciosos.</p>',
+    'legal_aviso_s3_title' => '3. Propiedade intelectual e industrial',
+    'legal_aviso_s3_body' => '<p>O código fonte, o deseño, a marca {{app_name}}, os textos e os elementos gráficos da Plataforma pertencen ao seu titular ou se usan con licenza. Queda prohibida a súa reprodución, distribución ou transformación sen autorización expresa, agás os usos permitidos pola lei.</p><p>Os datos persoais e contidos que introducen os usuarios (currículos, notas, mensaxes, documentos) pertencen aos seus respectivos titulares e non se ceden a terceiros salvo as cesións necesarias para prestar o servizo ou as esixidas por lei.</p>',
+    'legal_aviso_s4_title' => '4. Responsabilidade e servizos de terceiros',
+    'legal_aviso_s4_body' => '<p>O titular adopta medidas razoables de seguridade, dispoñibilidade e actualización, pero non pode garantir a ausencia total de interrupcións ou erros. Na medida permitida pola lei, non responde de danos derivados do uso indebido da Plataforma ou da indispoñibilidade de servizos alleos.</p><p>Algunhas funcións cargan servizos de terceiros unicamente cando o usuario accede a elas: videollamadas (Jitsi Meet), pizarra colaborativa (WBO), mapas (OpenStreetMap/Nominatim), vídeos incrustados (YouTube) e ligazóns a portais de emprego. Eses servizos réxense polas súas propias políticas e condicións.</p>',
+    'legal_aviso_s5_title' => '5. Protección de datos e intelixencia artificial',
+    'legal_aviso_s5_body' => '<p>O tratamento de datos persoais réxese pola Política de privacidade e a Política de cookies. As funcións de intelixencia artificial (Copilot) utilízanse para preparar borradores e suxestións con anonimización previa e revisión humana obrigatoria; non toman decisións automatizadas con efectos xurídicos sobre as persoas, conforme ao RGPD e ao Regulamento (UE) 2024/1689 (EU AI Act).</p>',
+    'legal_aviso_s6_title' => '6. Lexislación aplicable e xurisdición',
+    'legal_aviso_s6_body' => '<p>Este aviso réxese pola lexislación española. Para calquera controversia acudirase aos xulgados e tribunais que resulten competentes conforme ao domicilio do titular e á normativa de protección de consumidores e usuarios cando sexa aplicable.</p>',
+    'legal_aviso_s7_title' => '7. Modificacións e contacto',
+    'legal_aviso_s7_body' => '<p>O titular pode actualizar este aviso para adaptalo a cambios normativos ou técnicos; a data da última actualización figura na cabeceira desta páxina. Para calquera dúbida podes escribir a {{holder_email}}.</p>',
+
+    // Política de privacidade
+    'legal_privacidad_title' => 'Política de privacidade',
+    'legal_privacidad_meta' => 'Información sobre o tratamento de datos persoais conforme ao RGPD, a LOPDGDD e o EU AI Act.',
+    'legal_privacidad_intro' => 'Esta política explica como se tratan os datos persoais na plataforma {{app_name}}, de acordo co Regulamento (UE) 2016/679 (RGPD), a Lei Orgánica 3/2018 (LOPDGDD) e o Regulamento (UE) 2024/1689 (EU AI Act).',
+    'legal_privacidad_s1_title' => '1. Responsable do tratamento',
+    'legal_privacidad_s1_body' => '<p><strong>Responsable:</strong> {{holder_name}}<br><strong>NIF/CIF:</strong> {{holder_nif}}<br><strong>Domicilio:</strong> {{holder_address}}<br><strong>Correo de privacidade:</strong> {{holder_email}}<br><strong>Delegado de Protección de Datos (DPO):</strong> {{dpo_email}}</p>',
+    'legal_privacidad_s2_title' => '2. Datos persoais tratados',
+    'legal_privacidad_s2_body' => '<p>Trátanse datos identificativos e de contacto (nome, correo, teléfono), currículo e experiencia, vídeo-CV, candidaturas e autocandidaturas, formación, citas de axenda, mensaxes de chat, credenciais de portais de emprego (cifradas con AES-256) e datos técnicos de seguridade (IP, data e hora, rexistros de auditoría). Os datos de terceiros que acheguen os usuarios deben contar con base lexitimadora de quen os achega.</p>',
+    'legal_privacidad_s3_title' => '3. Finalidades e bases xurídicas',
+    'legal_privacidad_s3_body' => '<ul><li><strong>Prestar o servizo</strong> de xestión de orientación laboral: base contractual (art. 6.1.b RGPD).</li><li><strong>Xestionar candidaturas, formación e acompañamento</strong>: execución do servizo, interese lexítimo ou consentimento cando corresponda.</li><li><strong>Comunicacións e notificacións</strong>: consentimento ou interese lexítimo na relación co usuario.</li><li><strong>Seguridade, auditoría e prevención da fraude</strong>: interese lexítimo (art. 6.1.f RGPD).</li><li><strong>Cumprir obrigas legais</strong>: art. 6.1.c RGPD.</li><li><strong>Funcións de IA (Copilot)</strong>: consentimento específico no CV dixital, anonimización previa e supervisión humana.</li></ul>',
+    'legal_privacidad_s4_title' => '4. Prazos de conservación',
+    'legal_privacidad_s4_body' => '<p>Os datos consérvanse mentres se manteña a relación coa entidade ou o usuario e, despois, durante os prazos de prescrición legal e de responsabilidade. Os rexistros de auditoría e as copias de seguridade teñen prazos limitados. Transcorridos eses prazos, os datos suprímense ou anonimízanse de forma irreversible.</p>',
+    'legal_privacidad_s5_title' => '5. Destinatarios e servizos de terceiros',
+    'legal_privacidad_s5_body' => '<p>Non se ceden datos a terceiros salvo obriga legal ou autorización. Poden acceder como encargados do tratamento os provedores de aloxamento, mantemento e seguridade, con contrato conforme ao art. 28 RGPD. Algunhas funcións cargan servizos de terceiros só cando o usuario accede a elas (Jitsi Meet, WBO, OpenStreetMap/Nominatim, YouTube); eses servizos aplican as súas propias políticas. Se hai transferencias internacionais, ampáranse en decisións de adecuación ou garantías do art. 44 e seguintes do RGPD.</p>',
+    'legal_privacidad_s6_title' => '6. Os teus dereitos',
+    'legal_privacidad_s6_body' => '<p>Podes exercer os dereitos de acceso, rectificación, supresión, limitación do tratamento, portabilidade, oposición e a non ser obxecto de decisións automatizadas, así como retirar o teu consentimento, escribindo a {{holder_email}} ou a {{dpo_email}}. A aplicación permite exportar os teus datos en JSON e solicitar o borrado desde as opcións de privacidade. Se consideras que non se atenderon correctamente, podes reclamar ante a Axencia Española de Protección de Datos (www.aepd.es).</p>',
+    'legal_privacidad_s7_title' => '7. Seguridade e decisións automatizadas',
+    'legal_privacidad_s7_body' => '<p>Aplícanse medidas técnicas e organizativas como o cifrado de credenciais sensibles, o hash de contrasinais, o control de acceso por roles, as sesións con caducidade, os rexistros de auditoría e as copias de seguridade. A intelixencia artificial úsase como apoio á orientación: o texto anonimízase antes de analizalo, as suxestións requiren revisión humana e non se toman decisións automatizadas que produzan efectos xurídicos ou significativos (art. 22 RGPD; art. 14 EU AI Act).</p>',
+    'legal_privacidad_s8_title' => '8. Persoas menores de idade',
+    'legal_privacidad_s8_body' => '<p>O servizo diríxese a persoas con capacidade de obrar suficiente. Se se usase con persoas menores de 14 anos, será necesario o consentimento ou autorización dos seus representantes legais. Podes contactar con {{holder_email}} para calquera aclaración.</p>',
+
+    // Política de cookies
+    'legal_cookies_title' => 'Política de cookies',
+    'legal_cookies_meta' => 'Información sobre as cookies estritamente necesarias utilizadas por Tauler.',
+    'legal_cookies_intro' => 'Esta política informa sobre o uso de cookies e tecnoloxías similares en {{app_name}}, conforme ao artigo 22.2 da LSSI-CE e á normativa de protección de datos.',
+    'legal_cookies_s1_title' => '1. Que son as cookies',
+    'legal_cookies_s1_body' => '<p>As cookies son pequenos ficheiros que o navegador almacena para lembrar información. A Plataforma utiliza unicamente cookies técnicas estritamente necesarias para prestar o servizo solicitado, polo que non require un banner de consentimento previo.</p>',
+    'legal_cookies_s2_title' => '2. Cookies utilizadas',
+    'legal_cookies_s2_body' => '<p>Utilízase unha única cookie de sesión, xestionada por PHP (normalmente chamada <strong>PHPSESSID</strong>), de titularidade propia, de tipo técnico e duración de sesión (elimínase ao pechar o navegador ou ao caducar a sesión). A súa finalidade é manter a sesión autenticada, lembrar a preferencia de idioma convidada e protexer os formularios fronte a CSRF. Non se usa para publicidade, perfilado nin análise.</p>',
+    'legal_cookies_s3_title' => '3. Servizos de terceiros',
+    'legal_cookies_s3_body' => '<p>Non se instalan cookies analíticas, publicitarias nin de redes sociais. Ao abrir de forma voluntaria a videollamada (Jitsi Meet), a pizarra (WBO) ou un vídeo incrustado (YouTube), o navegador carga iframes de terceiros que poden establecer as súas propias cookies; o seu uso réxese polas políticas deses servizos. Os mapas de OpenStreetMap e a xeocodificación inversa de Nominatim solicítanse ao navegador só cando se usan esas funcións.</p>',
+    'legal_cookies_s4_title' => '4. Como xestionar as cookies',
+    'legal_cookies_s4_body' => '<p>Podes configurar o navegador para bloquear ou eliminar cookies. Ten en conta que bloquear a cookie de sesión impide iniciar sesión e usar a Plataforma. Para dúbidas sobre cookies, escribe a {{holder_email}}.</p>',
+    'legal_cookies_s5_title' => '5. Actualizacións',
+    'legal_cookies_s5_body' => '<p>Esta política pode actualizarse se cambian as cookies utilizadas ou a normativa aplicable. A data da última revisión indícase na cabeceira desta páxina.</p>',
+
+    // Declaración de accesibilidade
+    'legal_accesibilidad_title' => 'Declaración de accesibilidade',
+    'legal_accesibilidad_meta' => 'Compromiso de accesibilidade e conformidade con WCAG 2.1 AA, UNE-EN 301549, a Lei 13/2014 e o Decreto 56/2009.',
+    'legal_accesibilidad_intro' => '{{holder_name}} comprómetese a que a plataforma {{app_name}} sexa accesible para todas as persoas, de acordo coas pautas WCAG 2.1 nivel AA e a norma UNE-EN 301549.',
+    'legal_accesibilidad_s1_title' => '1. Marco normativo',
+    'legal_accesibilidad_s1_body' => '<p>En Cataluña resultan aplicables a Lei 13/2014, do 30 de outubro, de accesibilidade, e o Decreto 56/2009, do 7 de abril, para a promoción da accesibilidade das tecnoloxías dixitais. Se o titular é unha entidade do sector público, engádese a Lei 19/2014 de transparencia e acceso á información pública.</p>',
+    'legal_accesibilidad_s2_title' => '2. Medidas adoptadas',
+    'legal_accesibilidad_s2_body' => '<ul><li>Estrutura semántica con encabezados xerárquicos, rexións e ligazóns de salto ao contido.</li><li>Idioma declarado na páxina e nos cambios de idioma.</li><li>Navegación mediante teclado en menús, despregables e calendario, con indicador de foco visible.</li><li>Contraste de texto revisado para cumprir o nivel AA e cores configurables pola entidade.</li><li>Iconas decorativas ocultas a lectores de pantalla e etiquetas ARIA traducidas.</li><li>Formularios con etiquetas, mensaxes de erro e estados anunciados con roles ARIA.</li><li>Respecto da preferencia <code>prefers-reduced-motion</code> e estilos de impresión específicos.</li></ul>',
+    'legal_accesibilidad_s3_title' => '3. Limitacións coñecidas',
+    'legal_accesibilidad_s3_body' => '<p>A accesibilidade é un proceso continuo. Os modelos herdados poden incluír iconas decorativas ou textos pendentes de tradución, e algúns servizos de terceiros incrustados (Jitsi Meet, WBO, YouTube, mapas) non están baixo o noso control, polo que non se pode garantir a súa conformidade. Seguimos revisando e corrixindo barreiras.</p>',
+    'legal_accesibilidad_s4_title' => '4. Comunicación de barreiras e contacto',
+    'legal_accesibilidad_s4_body' => '<p>Se atopas unha barreira de accesibilidade, escríbenos a {{holder_email}} (ou a {{dpo_email}} se afecta datos persoais), indicando a páxina, a acción que intentabas realizar, o dispositivo e o navegador utilizados. Responderemos nun prazo razoable e intentaremos ofrecer unha alternativa de acceso.</p>',
+    'legal_accesibilidad_s5_title' => '5. Avaliación e actualización',
+    'legal_accesibilidad_s5_body' => '<p>Realízanse revisións periódicas, probas automáticas e manuais con lectores de pantalla e navegación por teclado. O obxectivo é manter o nivel WCAG 2.1 AA e avanzar cara a WCAG 2.2 AA en futuras revisións.</p>',
+];

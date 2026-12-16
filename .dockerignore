@@ -1,0 +1,7 @@
+.git
+.env
+.env.docker
+docker/db
+storage/uploads
+storage/backups
+*.log

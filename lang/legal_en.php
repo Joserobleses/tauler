@@ -1,0 +1,87 @@
+<?php
+/**
+ * English translation of the public legal pages.
+ * Overrides keys from the Spanish base dictionary lang/legal_es.php.
+ */
+return [
+    // Shared interface
+    'skip' => 'Skip to legal content',
+    'back_login' => 'Back to sign in',
+    'back_app' => 'Back to dashboard',
+    'last_updated' => 'Last updated: December 2026',
+    'pending_value' => '[pending configuration]',
+    'pending_notice' => 'The holder identification details marked as pending have not been configured yet. They will be completed in the organisation settings.',
+    'legal_docs_aria' => 'Legal documents',
+    'lang_switch_aria' => 'Change language',
+    'footer_rights' => 'All rights reserved.',
+
+    // Legal notice
+    'legal_aviso_title' => 'Legal notice',
+    'legal_aviso_meta' => 'Legal information and identification of the holder of the Tauler platform (LSSI-CE).',
+    'legal_aviso_intro' => 'This legal notice governs access to and use of the {{app_name}} platform (hereinafter "the Platform"), available at {{website_url}}, pursuant to Article 10 of Spanish Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE).',
+    'legal_aviso_s1_title' => '1. Platform holder',
+    'legal_aviso_s1_body' => '<p><strong>Holder:</strong> {{holder_name}}<br><strong>Tax ID (NIF/CIF):</strong> {{holder_nif}}<br><strong>Address:</strong> {{holder_address}}<br><strong>Email:</strong> {{holder_email}}</p><p>If the holder is a public sector body, Catalan Law 19/2014 of 29 December on transparency, access to public information and good governance is also applicable.</p>',
+    'legal_aviso_s2_title' => '2. Purpose and terms of use',
+    'legal_aviso_s2_body' => '<p>The Platform is a support tool for employment guidance teams to manage job applications, training, self-applications, schedules, communications and follow-up. Access requires personal credentials provided by the responsible entity.</p><p>Users undertake to use the Platform lawfully, diligently and respectfully, not to impersonate third parties, not to extract data in bulk or without authorisation, and not to introduce unlawful or malicious content.</p>',
+    'legal_aviso_s3_title' => '3. Intellectual and industrial property',
+    'legal_aviso_s3_body' => '<p>The source code, design, {{app_name}} brand, texts and graphic elements of the Platform belong to its holder or are used under licence. Their reproduction, distribution or transformation without express authorisation is prohibited, except for uses permitted by law.</p><p>Personal data and content entered by users (CVs, notes, messages, documents) belong to their respective owners and are not transferred to third parties except where necessary to provide the service or required by law.</p>',
+    'legal_aviso_s4_title' => '4. Liability and third-party services',
+    'legal_aviso_s4_body' => '<p>The holder adopts reasonable security, availability and update measures, but cannot guarantee the complete absence of interruptions or errors. To the extent permitted by law, the holder is not liable for damage arising from misuse of the Platform or from the unavailability of third-party services.</p><p>Some features load third-party services only when the user accesses them: video calls (Jitsi Meet), collaborative whiteboard (WBO), maps (OpenStreetMap/Nominatim), embedded videos (YouTube) and links to job portals. Those services are governed by their own policies and terms.</p>',
+    'legal_aviso_s5_title' => '5. Data protection and artificial intelligence',
+    'legal_aviso_s5_body' => '<p>Personal data processing is governed by the Privacy Policy and the Cookie Policy. Artificial intelligence features (Copilot) are used to prepare drafts and suggestions with prior anonymisation and mandatory human review; they do not make automated decisions producing legal effects on individuals, in accordance with the GDPR and Regulation (EU) 2024/1689 (EU AI Act).</p>',
+    'legal_aviso_s6_title' => '6. Applicable law and jurisdiction',
+    'legal_aviso_s6_body' => '<p>This notice is governed by Spanish law. Any dispute shall be submitted to the courts and tribunals competent under the holder\'s domicile and to consumer protection regulations where applicable.</p>',
+    'legal_aviso_s7_title' => '7. Amendments and contact',
+    'legal_aviso_s7_body' => '<p>The holder may update this notice to adapt it to legal or technical changes; the date of the last update appears in the header of this page. For any questions you may write to {{holder_email}}.</p>',
+
+    // Privacy policy
+    'legal_privacidad_title' => 'Privacy policy',
+    'legal_privacidad_meta' => 'Information on the processing of personal data under the GDPR, the Spanish LOPDGDD and the EU AI Act.',
+    'legal_privacidad_intro' => 'This policy explains how personal data is processed on the {{app_name}} platform, in accordance with Regulation (EU) 2016/679 (GDPR), Spanish Organic Law 3/2018 (LOPDGDD) and Regulation (EU) 2024/1689 (EU AI Act).',
+    'legal_privacidad_s1_title' => '1. Data controller',
+    'legal_privacidad_s1_body' => '<p><strong>Controller:</strong> {{holder_name}}<br><strong>Tax ID (NIF/CIF):</strong> {{holder_nif}}<br><strong>Address:</strong> {{holder_address}}<br><strong>Privacy email:</strong> {{holder_email}}<br><strong>Data Protection Officer (DPO):</strong> {{dpo_email}}</p>',
+    'legal_privacidad_s2_title' => '2. Personal data processed',
+    'legal_privacidad_s2_body' => '<p>We process identification and contact data (name, email, telephone), CV and experience, video CV, job applications and self-applications, training, calendar appointments, chat messages, job portal credentials (encrypted with AES-256) and technical security data (IP address, date and time, audit logs). Personal data of third parties provided by users must have a lawful basis from the person providing it.</p>',
+    'legal_privacidad_s3_title' => '3. Purposes and legal bases',
+    'legal_privacidad_s3_body' => '<ul><li><strong>Providing the employment guidance management service</strong>: contractual basis (Art. 6(1)(b) GDPR).</li><li><strong>Managing applications, training and follow-up</strong>: performance of the service, legitimate interest or consent where applicable.</li><li><strong>Communications and notifications</strong>: consent or legitimate interest in the relationship with the user.</li><li><strong>Security, auditing and fraud prevention</strong>: legitimate interest (Art. 6(1)(f) GDPR).</li><li><strong>Complying with legal obligations</strong>: Art. 6(1)(c) GDPR.</li><li><strong>AI features (Copilot)</strong>: specific consent in the digital CV, prior anonymisation and human oversight.</li></ul>',
+    'legal_privacidad_s4_title' => '4. Retention periods',
+    'legal_privacidad_s4_body' => '<p>Data is retained for as long as the relationship with the entity or user lasts and, afterwards, for the applicable legal and liability limitation periods. Audit logs and backups have limited retention periods. Once those periods have elapsed, data is deleted or irreversibly anonymised.</p>',
+    'legal_privacidad_s5_title' => '5. Recipients and third-party services',
+    'legal_privacidad_s5_body' => '<p>Data is not disclosed to third parties except where required by law or authorised. Hosting, maintenance and security providers may access data as processors under a contract meeting Art. 28 GDPR. Some features load third-party services only when the user accesses them (Jitsi Meet, WBO, OpenStreetMap/Nominatim, YouTube); those services apply their own policies. Any international transfers are covered by adequacy decisions or the safeguards of Art. 44 et seq. GDPR.</p>',
+    'legal_privacidad_s6_title' => '6. Your rights',
+    'legal_privacidad_s6_body' => '<p>You may exercise your rights of access, rectification, erasure, restriction of processing, portability, objection and not to be subject to automated decisions, and withdraw your consent, by writing to {{holder_email}} or {{dpo_email}}. The application allows you to export your data in JSON and request erasure from the privacy options. If you believe your request has not been properly handled, you may lodge a complaint with the Spanish Data Protection Agency (www.aepd.es).</p>',
+    'legal_privacidad_s7_title' => '7. Security and automated decisions',
+    'legal_privacidad_s7_body' => '<p>Technical and organisational measures are applied, including encryption of sensitive credentials, password hashing, role-based access control, session expiry, audit logs and backups. Artificial intelligence is used to support guidance: text is anonymised before analysis, suggestions require human review, and no automated decisions producing legal or similarly significant effects are made (Art. 22 GDPR; Art. 14 EU AI Act).</p>',
+    'legal_privacidad_s8_title' => '8. Minors',
+    'legal_privacidad_s8_body' => '<p>The service is intended for persons with sufficient legal capacity. If used with persons under 14 years of age, the consent or authorisation of their legal representatives will be required. You can contact {{holder_email}} for any clarification.</p>',
+
+    // Cookie policy
+    'legal_cookies_title' => 'Cookie policy',
+    'legal_cookies_meta' => 'Information about the strictly necessary cookies used by Tauler.',
+    'legal_cookies_intro' => 'This policy explains the use of cookies and similar technologies on {{app_name}}, in accordance with Article 22.2 of the LSSI-CE and data protection regulations.',
+    'legal_cookies_s1_title' => '1. What cookies are',
+    'legal_cookies_s1_body' => '<p>Cookies are small files stored by the browser to remember information. The Platform uses only technical cookies strictly necessary to provide the requested service, so no prior consent banner is required.</p>',
+    'legal_cookies_s2_title' => '2. Cookies used',
+    'legal_cookies_s2_body' => '<p>A single session cookie is used, managed by PHP (usually named <strong>PHPSESSID</strong>), first-party, technical, with session duration (deleted when the browser is closed or the session expires). Its purpose is to maintain the authenticated session, remember the guest language preference and protect forms against CSRF. It is not used for advertising, profiling or analytics.</p>',
+    'legal_cookies_s3_title' => '3. Third-party services',
+    'legal_cookies_s3_body' => '<p>No analytics, advertising or social media cookies are installed. When the user voluntarily opens the video call (Jitsi Meet), the whiteboard (WBO) or an embedded video (YouTube), the browser loads third-party iframes that may set their own cookies; their use is governed by those services\' policies. OpenStreetMap maps and Nominatim reverse geocoding are requested by the browser only when those features are used.</p>',
+    'legal_cookies_s4_title' => '4. How to manage cookies',
+    'legal_cookies_s4_body' => '<p>You can configure your browser to block or delete cookies. Please note that blocking the session cookie prevents signing in and using the Platform. For cookie questions, write to {{holder_email}}.</p>',
+    'legal_cookies_s5_title' => '5. Updates',
+    'legal_cookies_s5_body' => '<p>This policy may be updated if the cookies used or applicable regulations change. The date of the last review is shown in the header of this page.</p>',
+
+    // Accessibility statement
+    'legal_accesibilidad_title' => 'Accessibility statement',
+    'legal_accesibilidad_meta' => 'Accessibility commitment and compliance with WCAG 2.1 AA, UNE-EN 301549, Catalan Law 13/2014 and Decree 56/2009.',
+    'legal_accesibilidad_intro' => '{{holder_name}} is committed to making the {{app_name}} platform accessible to everyone, in accordance with the WCAG 2.1 level AA guidelines and the UNE-EN 301549 standard.',
+    'legal_accesibilidad_s1_title' => '1. Legal framework',
+    'legal_accesibilidad_s1_body' => '<p>In Catalonia, Catalan Law 13/2014 of 30 October on accessibility and Decree 56/2009 of 7 April on promoting the accessibility of digital technologies apply. If the holder is a public sector body, Catalan Law 19/2014 on transparency and access to public information also applies.</p>',
+    'legal_accesibilidad_s2_title' => '2. Measures taken',
+    'legal_accesibilidad_s2_body' => '<ul><li>Semantic structure with hierarchical headings, landmarks and skip links.</li><li>Language declared on the page and on language switches.</li><li>Keyboard navigation in menus, dropdowns and the calendar, with a visible focus indicator.</li><li>Text contrast reviewed to meet level AA, with colours configurable by the entity.</li><li>Decorative icons hidden from screen readers and translated ARIA labels.</li><li>Forms with labels, error messages and states announced through ARIA roles.</li><li>Respect for the <code>prefers-reduced-motion</code> preference and specific print styles.</li></ul>',
+    'legal_accesibilidad_s3_title' => '3. Known limitations',
+    'legal_accesibilidad_s3_body' => '<p>Accessibility is an ongoing process. Legacy templates may include decorative icons or texts pending translation, and some embedded third-party services (Jitsi Meet, WBO, YouTube, maps) are outside our control, so their compliance cannot be guaranteed. We continue reviewing and fixing barriers.</p>',
+    'legal_accesibilidad_s4_title' => '4. Reporting barriers and contact',
+    'legal_accesibilidad_s4_body' => '<p>If you find an accessibility barrier, write to {{holder_email}} (or {{dpo_email}} if it affects personal data), indicating the page, the action you were trying to perform, the device and the browser used. We will respond within a reasonable time and try to offer an alternative means of access.</p>',
+    'legal_accesibilidad_s5_title' => '5. Assessment and update',
+    'legal_accesibilidad_s5_body' => '<p>Periodic reviews, automated and manual tests with screen readers and keyboard navigation are carried out. The aim is to maintain WCAG 2.1 AA and move towards WCAG 2.2 AA in future reviews.</p>',
+];

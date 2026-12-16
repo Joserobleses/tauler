@@ -1,0 +1,18 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.docker.example
+*.pem
+*.key
+*.p12
+
+# Datos privados de ejecución
+storage/uploads/
+storage/backups/
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
